@@ -1,0 +1,43 @@
+{
+  "start_time": null,
+  "start_date": null,
+  "channel_id": 1578652318843535420,
+  "last_reset_key": null,
+  "notified": [],
+  "discord_retry_until": 0.0,
+  "schedules": {
+    "กล่องพิเศษ": {
+      "first": 67,
+      "interval": 67
+    },
+    "จุดขายสารสกัด": {
+      "first": 30,
+      "interval": 60
+    },
+    "กล่องลูป": {
+      "first": 60,
+      "interval": 120
+    },
+    "กล่องเทียร์": {
+      "first": 30,
+      "interval": 51
+    },
+    "กล่อง All": {
+      "first": 50,
+      "interval": 71
+    }
+  },
+  "members": [],
+  "member_bindings": {},
+  "attendance": {},
+  "records": {},
+  "event_photos": {},
+  "lineups": [],
+  "leave_requests": [],
+  "payment_rooms": [],
+  "payment_submissions": [],
+  "warehouse_items": [],
+  "warehouse_moves": [],
+  "notification_channel_id": null,
+  "mention_role_id": null
+}
